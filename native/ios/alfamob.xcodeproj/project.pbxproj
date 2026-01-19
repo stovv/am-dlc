@@ -1,0 +1,650 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		520BF13C9E51080E80DD47F5 /* libPods-alfamob.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 180762527EB3B047C019EDB8 /* libPods-alfamob.a */; };
+		556BFF692F16989500F98F07 /* PartnerIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 556BFF682F16989500F98F07 /* PartnerIcon.swift */; };
+		55F912BC2F1688E90046E5EF /* HeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F912B62F1688E90046E5EF /* HeaderView.swift */; };
+		55F912BD2F1688E90046E5EF /* ReactViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F912BA2F1688E90046E5EF /* ReactViewController.swift */; };
+		55F912BE2F1688E90046E5EF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F912B52F1688E90046E5EF /* ContentView.swift */; };
+		55F912BF2F1688E90046E5EF /* InvestmentsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F912B72F1688E90046E5EF /* InvestmentsSection.swift */; };
+		55F912C02F1688E90046E5EF /* OffersSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F912B92F1688E90046E5EF /* OffersSection.swift */; };
+		55F912C12F1688E90046E5EF /* BottomNavigationBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F912B32F1688E90046E5EF /* BottomNavigationBar.swift */; };
+		55F912C22F1688E90046E5EF /* CategoriesSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F912B42F1688E90046E5EF /* CategoriesSection.swift */; };
+		55F912C32F1688E90046E5EF /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F912B82F1688E90046E5EF /* Models.swift */; };
+		55F912C42F1688E90046E5EF /* RNView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F912BB2F1688E90046E5EF /* RNView.swift */; };
+		55F912CC2F16890F0046E5EF /* Expo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 55F912C92F16890F0046E5EF /* Expo.plist */; };
+		55F912CD2F16890F0046E5EF /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 55F912C72F16890F0046E5EF /* PrivacyInfo.xcprivacy */; };
+		55F912CE2F16890F0046E5EF /* SplashScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 55F912C82F16890F0046E5EF /* SplashScreen.storyboard */; };
+		55F912D12F1689380046E5EF /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 55F912D02F1689380046E5EF /* Images.xcassets */; };
+		55F912D22F1689380046E5EF /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F912CF2F1689380046E5EF /* App.swift */; };
+		55F914802F1692750046E5EF /* HostNavigationModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F912E92F1692750046E5EF /* HostNavigationModule.swift */; };
+		55F914812F1692750046E5EF /* FollowLocationModule.m in Sources */ = {isa = PBXBuildFile; fileRef = 55F912DF2F1692750046E5EF /* FollowLocationModule.m */; };
+		55F914822F1692750046E5EF /* HostNavigationModule.m in Sources */ = {isa = PBXBuildFile; fileRef = 55F912E82F1692750046E5EF /* HostNavigationModule.m */; };
+		55F914832F1692750046E5EF /* FollowLocationModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F912E02F1692750046E5EF /* FollowLocationModule.swift */; };
+		780E9945DEE1ACCC2E84AA41 /* ExpoModulesProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 217E60D0E577426F1E582AFA /* ExpoModulesProvider.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		13B07F961A680F5B00A75B9A /* alfamob.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = alfamob.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		180762527EB3B047C019EDB8 /* libPods-alfamob.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-alfamob.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		217E60D0E577426F1E582AFA /* ExpoModulesProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExpoModulesProvider.swift; path = "Pods/Target Support Files/Pods-alfamob/ExpoModulesProvider.swift"; sourceTree = "<group>"; };
+		235D65C7EE3889F29491EE53 /* Pods-alfamob.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-alfamob.release.xcconfig"; path = "Target Support Files/Pods-alfamob/Pods-alfamob.release.xcconfig"; sourceTree = "<group>"; };
+		2D264090FBAD92D2C063622C /* Pods-alfamob.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-alfamob.debug.xcconfig"; path = "Target Support Files/Pods-alfamob/Pods-alfamob.debug.xcconfig"; sourceTree = "<group>"; };
+		30B3DF7CBB4F7B6DAF317BFB /* Pods-alfamob.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-alfamob.release.xcconfig"; path = "Target Support Files/Pods-alfamob/Pods-alfamob.release.xcconfig"; sourceTree = "<group>"; };
+		556BFF682F16989500F98F07 /* PartnerIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PartnerIcon.swift; path = alfamob/PartnerIcon.swift; sourceTree = SOURCE_ROOT; };
+		55F912B32F1688E90046E5EF /* BottomNavigationBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BottomNavigationBar.swift; path = ../alfamob/BottomNavigationBar.swift; sourceTree = "<group>"; };
+		55F912B42F1688E90046E5EF /* CategoriesSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CategoriesSection.swift; path = ../alfamob/CategoriesSection.swift; sourceTree = "<group>"; };
+		55F912B52F1688E90046E5EF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ContentView.swift; path = ../alfamob/ContentView.swift; sourceTree = "<group>"; };
+		55F912B62F1688E90046E5EF /* HeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HeaderView.swift; path = ../alfamob/HeaderView.swift; sourceTree = "<group>"; };
+		55F912B72F1688E90046E5EF /* InvestmentsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = InvestmentsSection.swift; path = ../alfamob/InvestmentsSection.swift; sourceTree = "<group>"; };
+		55F912B82F1688E90046E5EF /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Models.swift; path = ../alfamob/Models.swift; sourceTree = "<group>"; };
+		55F912B92F1688E90046E5EF /* OffersSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OffersSection.swift; path = ../alfamob/OffersSection.swift; sourceTree = "<group>"; };
+		55F912BA2F1688E90046E5EF /* ReactViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ReactViewController.swift; path = ../alfamob/ReactViewController.swift; sourceTree = "<group>"; };
+		55F912BB2F1688E90046E5EF /* RNView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RNView.swift; path = ../alfamob/RNView.swift; sourceTree = "<group>"; };
+		55F912C52F16890F0046E5EF /* alfamob.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = alfamob.entitlements; path = alfamob/alfamob.entitlements; sourceTree = "<group>"; };
+		55F912C62F16890F0046E5EF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = alfamob/Info.plist; sourceTree = "<group>"; };
+		55F912C72F16890F0046E5EF /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = alfamob/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		55F912C82F16890F0046E5EF /* SplashScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = SplashScreen.storyboard; path = alfamob/SplashScreen.storyboard; sourceTree = "<group>"; };
+		55F912C92F16890F0046E5EF /* Expo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Expo.plist; sourceTree = "<group>"; };
+		55F912CF2F1689380046E5EF /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = App.swift; path = ../alfamob/App.swift; sourceTree = "<group>"; };
+		55F912D02F1689380046E5EF /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = alfamob/Images.xcassets; sourceTree = "<group>"; };
+		55F912DF2F1692750046E5EF /* FollowLocationModule.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = FollowLocationModule.m; path = ios/FollowLocationModule.m; sourceTree = "<group>"; };
+		55F912E02F1692750046E5EF /* FollowLocationModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FollowLocationModule.swift; path = ios/FollowLocationModule.swift; sourceTree = "<group>"; };
+		55F912E82F1692750046E5EF /* HostNavigationModule.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = HostNavigationModule.m; path = ios/HostNavigationModule.m; sourceTree = "<group>"; };
+		55F912E92F1692750046E5EF /* HostNavigationModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HostNavigationModule.swift; path = ios/HostNavigationModule.swift; sourceTree = "<group>"; };
+		C7C0BDF405872F36B91A56DB /* Pods-alfamob.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-alfamob.debug.xcconfig"; path = "Target Support Files/Pods-alfamob/Pods-alfamob.debug.xcconfig"; sourceTree = "<group>"; };
+		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		13B07F8C1A680F5B00A75B9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				520BF13C9E51080E80DD47F5 /* libPods-alfamob.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0FFCBEF932979C2DA6EA7D12 /* alfamob */ = {
+			isa = PBXGroup;
+			children = (
+				217E60D0E577426F1E582AFA /* ExpoModulesProvider.swift */,
+			);
+			name = alfamob;
+			sourceTree = "<group>";
+		};
+		13B07FAE1A68108700A75B9A /* alfamob */ = {
+			isa = PBXGroup;
+			children = (
+				55F912D32F16896D0046E5EF /* src */,
+				55F912D02F1689380046E5EF /* Images.xcassets */,
+				55F912C52F16890F0046E5EF /* alfamob.entitlements */,
+				55F912C62F16890F0046E5EF /* Info.plist */,
+				55F912C72F16890F0046E5EF /* PrivacyInfo.xcprivacy */,
+				55F912C82F16890F0046E5EF /* SplashScreen.storyboard */,
+				55F912CA2F16890F0046E5EF /* Supporting */,
+			);
+			name = alfamob;
+			sourceTree = "<group>";
+		};
+		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
+				180762527EB3B047C019EDB8 /* libPods-alfamob.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		55F912CA2F16890F0046E5EF /* Supporting */ = {
+			isa = PBXGroup;
+			children = (
+				55F912C92F16890F0046E5EF /* Expo.plist */,
+			);
+			name = Supporting;
+			path = alfamob/Supporting;
+			sourceTree = "<group>";
+		};
+		55F912D32F16896D0046E5EF /* src */ = {
+			isa = PBXGroup;
+			children = (
+				556BFF682F16989500F98F07 /* PartnerIcon.swift */,
+				55F912CF2F1689380046E5EF /* App.swift */,
+				55F912B32F1688E90046E5EF /* BottomNavigationBar.swift */,
+				55F912B42F1688E90046E5EF /* CategoriesSection.swift */,
+				55F912B52F1688E90046E5EF /* ContentView.swift */,
+				55F912B62F1688E90046E5EF /* HeaderView.swift */,
+				55F912B72F1688E90046E5EF /* InvestmentsSection.swift */,
+				55F912B82F1688E90046E5EF /* Models.swift */,
+				55F912B92F1688E90046E5EF /* OffersSection.swift */,
+				55F912BA2F1688E90046E5EF /* ReactViewController.swift */,
+				55F912BB2F1688E90046E5EF /* RNView.swift */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+		55F912E62F1692750046E5EF /* follow-location */ = {
+			isa = PBXGroup;
+			children = (
+				55F912DF2F1692750046E5EF /* FollowLocationModule.m */,
+				55F912E02F1692750046E5EF /* FollowLocationModule.swift */,
+			);
+			path = "follow-location";
+			sourceTree = "<group>";
+		};
+		55F912EF2F1692750046E5EF /* navigation */ = {
+			isa = PBXGroup;
+			children = (
+				55F912E82F1692750046E5EF /* HostNavigationModule.m */,
+				55F912E92F1692750046E5EF /* HostNavigationModule.swift */,
+			);
+			path = navigation;
+			sourceTree = "<group>";
+		};
+		55F9147F2F1692750046E5EF /* native-modules */ = {
+			isa = PBXGroup;
+			children = (
+				55F912E62F1692750046E5EF /* follow-location */,
+				55F912EF2F1692750046E5EF /* navigation */,
+			);
+			name = "native-modules";
+			path = "/Users/dstavrov/Develop/alfabank/am-dlc/native-modules";
+			sourceTree = "<absolute>";
+		};
+		7AAA2C0F7569CE2FE293B244 /* ExpoModulesProviders */ = {
+			isa = PBXGroup;
+			children = (
+				0FFCBEF932979C2DA6EA7D12 /* alfamob */,
+			);
+			name = ExpoModulesProviders;
+			sourceTree = "<group>";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		83CBB9F61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				55F9147F2F1692750046E5EF /* native-modules */,
+				13B07FAE1A68108700A75B9A /* alfamob */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+				2D16E6871FA4F8E400B85C8A /* Frameworks */,
+				FFC60CD8BAF86B5FC2A3C861 /* Pods */,
+				7AAA2C0F7569CE2FE293B244 /* ExpoModulesProviders */,
+			);
+			indentWidth = 2;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			usesTabs = 0;
+		};
+		83CBBA001A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				13B07F961A680F5B00A75B9A /* alfamob.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FFC60CD8BAF86B5FC2A3C861 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				2D264090FBAD92D2C063622C /* Pods-alfamob.debug.xcconfig */,
+				235D65C7EE3889F29491EE53 /* Pods-alfamob.release.xcconfig */,
+				C7C0BDF405872F36B91A56DB /* Pods-alfamob.debug.xcconfig */,
+				30B3DF7CBB4F7B6DAF317BFB /* Pods-alfamob.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		13B07F861A680F5B00A75B9A /* alfamob */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "alfamob" */;
+			buildPhases = (
+				08A4A3CD28434E44B6B9DE2E /* [CP] Check Pods Manifest.lock */,
+				34FA2310237CB7B30F112B19 /* [Expo] Configure project */,
+				13B07F871A680F5B00A75B9A /* Sources */,
+				13B07F8C1A680F5B00A75B9A /* Frameworks */,
+				13B07F8E1A680F5B00A75B9A /* Resources */,
+				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
+				800E24972A6A228C8D4807E9 /* [CP] Copy Pods Resources */,
+				A3A6FDE1504D117D66020BFD /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = alfamob;
+			productName = alfamob;
+			productReference = 13B07F961A680F5B00A75B9A /* alfamob.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83CBB9F71A601CBA00E9B192 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1130;
+				TargetAttributes = {
+					13B07F861A680F5B00A75B9A = {
+						LastSwiftMigration = 1250;
+					};
+				};
+			};
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "alfamob" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 83CBB9F61A601CBA00E9B192;
+			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				13B07F861A680F5B00A75B9A /* alfamob */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		13B07F8E1A680F5B00A75B9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55F912D12F1689380046E5EF /* Images.xcassets in Resources */,
+				55F912CC2F16890F0046E5EF /* Expo.plist in Resources */,
+				55F912CD2F16890F0046E5EF /* PrivacyInfo.xcprivacy in Resources */,
+				55F912CE2F16890F0046E5EF /* SplashScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [[ -f \"$PODS_ROOT/../.xcode.env\" ]]; then\n  source \"$PODS_ROOT/../.xcode.env\"\nfi\nif [[ -f \"$PODS_ROOT/../.xcode.env.local\" ]]; then\n  source \"$PODS_ROOT/../.xcode.env.local\"\nfi\n\n# The project root by default is one level up from the ios directory\nexport PROJECT_ROOT=\"$PROJECT_DIR\"/..\n\nif [[ \"$CONFIGURATION\" = *Debug* ]]; then\n  export SKIP_BUNDLING=1\nfi\nif [[ -z \"$ENTRY_FILE\" ]]; then\n  # Set the entry JS file using the bundler's entry resolution.\n  export ENTRY_FILE=\"$(\"$NODE_BINARY\" -e \"require('expo/scripts/resolveAppEntry')\" \"$PROJECT_ROOT\" ios absolute | tail -n 1)\"\nfi\n\nif [[ -z \"$CLI_PATH\" ]]; then\n  # Use Expo CLI\n  export CLI_PATH=\"$(\"$NODE_BINARY\" --print \"require.resolve('@expo/cli', { paths: [require.resolve('expo/package.json')] })\")\"\nfi\nif [[ -z \"$BUNDLE_COMMAND\" ]]; then\n  # Default Expo CLI command for bundling\n  export BUNDLE_COMMAND=\"export:embed\"\nfi\n\n# Source .xcode.env.updates if it exists to allow\n# SKIP_BUNDLING to be unset if needed\nif [[ -f \"$PODS_ROOT/../.xcode.env.updates\" ]]; then\n  source \"$PODS_ROOT/../.xcode.env.updates\"\nfi\n# Source local changes to allow overrides\n# if needed\nif [[ -f \"$PODS_ROOT/../.xcode.env.local\" ]]; then\n  source \"$PODS_ROOT/../.xcode.env.local\"\nfi\n\n`\"$NODE_BINARY\" --print \"require('path').dirname(require.resolve('react-native/package.json')) + '/scripts/react-native-xcode.sh'\"`\n\n";
+		};
+		08A4A3CD28434E44B6B9DE2E /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-alfamob-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		34FA2310237CB7B30F112B19 /* [Expo] Configure project */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/.xcode.env",
+				"$(SRCROOT)/.xcode.env.local",
+				"$(SRCROOT)/alfamob/alfamob.entitlements",
+				"$(SRCROOT)/Pods/Target Support Files/Pods-alfamob/expo-configure-project.sh",
+			);
+			name = "[Expo] Configure project";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(SRCROOT)/Pods/Target Support Files/Pods-alfamob/ExpoModulesProvider.swift",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# This script configures Expo modules and generates the modules provider file.\nbash -l -c \"./Pods/Target\\ Support\\ Files/Pods-alfamob/expo-configure-project.sh\"\n";
+		};
+		800E24972A6A228C8D4807E9 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-alfamob/Pods-alfamob-resources.sh",
+				"${PODS_CONFIGURATION_BUILD_DIR}/EXConstants/EXConstants.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/EXConstants/ExpoConstants_privacy.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/ExpoFileSystem/ExpoFileSystem_privacy.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/RCT-Folly/RCT-Folly_privacy.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/RNSVG/RNSVGFilters.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/React-Core/React-Core_privacy.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/React-cxxreact/React-cxxreact_privacy.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/boost/boost_privacy.bundle",
+				"${PODS_CONFIGURATION_BUILD_DIR}/glog/glog_privacy.bundle",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/EXConstants.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/ExpoConstants_privacy.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/ExpoFileSystem_privacy.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/RCT-Folly_privacy.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/RNSVGFilters.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/React-Core_privacy.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/React-cxxreact_privacy.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/boost_privacy.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/glog_privacy.bundle",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-alfamob/Pods-alfamob-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A3A6FDE1504D117D66020BFD /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-alfamob/Pods-alfamob-frameworks.sh",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/hermes-engine/Pre-built/hermes.framework/hermes",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/hermes.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-alfamob/Pods-alfamob-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		13B07F871A680F5B00A75B9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55F912D22F1689380046E5EF /* App.swift in Sources */,
+				556BFF692F16989500F98F07 /* PartnerIcon.swift in Sources */,
+				55F912BC2F1688E90046E5EF /* HeaderView.swift in Sources */,
+				55F912BD2F1688E90046E5EF /* ReactViewController.swift in Sources */,
+				55F912BE2F1688E90046E5EF /* ContentView.swift in Sources */,
+				55F912BF2F1688E90046E5EF /* InvestmentsSection.swift in Sources */,
+				55F912C02F1688E90046E5EF /* OffersSection.swift in Sources */,
+				55F912C12F1688E90046E5EF /* BottomNavigationBar.swift in Sources */,
+				55F912C22F1688E90046E5EF /* CategoriesSection.swift in Sources */,
+				55F914802F1692750046E5EF /* HostNavigationModule.swift in Sources */,
+				55F914812F1692750046E5EF /* FollowLocationModule.m in Sources */,
+				55F914822F1692750046E5EF /* HostNavigationModule.m in Sources */,
+				55F914832F1692750046E5EF /* FollowLocationModule.swift in Sources */,
+				55F912C32F1688E90046E5EF /* Models.swift in Sources */,
+				55F912C42F1688E90046E5EF /* RNView.swift in Sources */,
+				780E9945DEE1ACCC2E84AA41 /* ExpoModulesProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		13B07F941A680F5B00A75B9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C7C0BDF405872F36B91A56DB /* Pods-alfamob.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = alfamob/alfamob.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SR6NS4SQQ4;
+				ENABLE_BITCODE = NO;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"FB_SONARKIT_ENABLED=1",
+				);
+				INFOPLIST_FILE = alfamob/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -D EXPO_CONFIGURATION_DEBUG";
+				PRODUCT_BUNDLE_IDENTIFIER = com.coreds.alfamob;
+				PRODUCT_NAME = alfamob;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		13B07F951A680F5B00A75B9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 30B3DF7CBB4F7B6DAF317BFB /* Pods-alfamob.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = alfamob/alfamob.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SR6NS4SQQ4;
+				INFOPLIST_FILE = alfamob/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				OTHER_SWIFT_FLAGS = "$(inherited) -D EXPO_CONFIGURATION_RELEASE";
+				PRODUCT_BUNDLE_IDENTIFIER = com.coreds.alfamob;
+				PRODUCT_NAME = alfamob;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		83CBBA201A601CBA00E9B192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = "$(SDKROOT)/usr/lib/swift\"$(inherited)\"";
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					" ",
+				);
+				REACT_NATIVE_PATH = "${PODS_ROOT}/.././node_modules/react-native";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				USE_HERMES = true;
+			};
+			name = Debug;
+		};
+		83CBBA211A601CBA00E9B192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = "$(SDKROOT)/usr/lib/swift\"$(inherited)\"";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					" ",
+				);
+				REACT_NATIVE_PATH = "${PODS_ROOT}/.././node_modules/react-native";
+				SDKROOT = iphoneos;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				USE_HERMES = true;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "alfamob" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13B07F941A680F5B00A75B9A /* Debug */,
+				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "alfamob" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83CBBA201A601CBA00E9B192 /* Debug */,
+				83CBBA211A601CBA00E9B192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 83CBB9F71A601CBA00E9B192 /* Project object */;
+}

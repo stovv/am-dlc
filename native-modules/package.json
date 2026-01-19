@@ -1,0 +1,23 @@
+{
+  "name": "@am/native-modules",
+  "version": "1.0.2",
+  "main": "index.ts",
+  "packageManager": "yarn@4.10.3",
+  "scripts": {
+    "prepublishOnly": "echo 'This package is ready to be published'"
+  },
+  "keywords": [
+    "expo",
+    "react-native",
+    "native-modules",
+    "expo-plugin"
+  ],
+  "peerDependencies": {
+    "expo": ">=49.0.0",
+    "react": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "@expo/config-plugins": "^8.0.0"
+  }
+}
