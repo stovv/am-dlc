@@ -4,14 +4,17 @@ import Header from './header';
 
 type PageLayoutProps = {
   children?: ReactNode;
+  scroll?: boolean;
 };
-export const PageLayout = ({ children }: PageLayoutProps) => {
+export const PageLayout = ({ children, scroll = true }: PageLayoutProps) => {
+  const PageView = scroll ? ScrollView : View;
+
   return (
-    <ScrollView showsVerticalScrollIndicator={false} style={styles.container}>
+    <PageView showsVerticalScrollIndicator={false} style={styles.container}>
       <Header />
       {children}
       <View style={styles.bottomSpacer} />
-    </ScrollView>
+    </PageView>
   );
 };
 

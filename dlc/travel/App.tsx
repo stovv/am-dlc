@@ -4,6 +4,7 @@ import React from 'react';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { BookmarkIcon, ChatIcon, HomeIcon, ProfileIcon } from './components/icons';
 import TabBar from './components/tab-bar';
+import Assistant from './pages/assistant';
 import HomePage from './pages/home/index';
 import Orders from './pages/orders';
 import Profile from './pages/profile';
@@ -46,7 +47,7 @@ export default function App() {
           />
           <Tab.Screen
             name="Chat"
-            component={Profile}
+            component={Assistant}
             options={{
               tabBarIcon: ({ color, size }) => <ChatIcon color={color} />,
               title: 'Ассистент',

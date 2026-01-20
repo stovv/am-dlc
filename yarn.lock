@@ -2905,9 +2905,49 @@ __metadata:
   languageName: node
   linkType: hard
 
-"alfamob@workspace:native/ios":
+"alfamob-android@workspace:native/android":
   version: 0.0.0-use.local
-  resolution: "alfamob@workspace:native/ios"
+  resolution: "alfamob-android@workspace:native/android"
+  dependencies:
+    "@am/native-modules": "workspace:^"
+    "@babel/core": "npm:^7.25.2"
+    "@bottom-tabs/react-navigation": "npm:^1.0.2"
+    "@expo/config-plugins": "npm:~54.0.4"
+    "@expo/metro-runtime": "npm:~6.1.2"
+    "@react-native-community/cli": "npm:^20.0.2"
+    "@react-navigation/bottom-tabs": "npm:^7.2.0"
+    "@react-navigation/native": "npm:^7.1.17"
+    "@react-navigation/native-stack": "npm:^7.3.25"
+    "@react-navigation/stack": "npm:^7.4.7"
+    "@reduxjs/toolkit": "npm:^2.8.2"
+    "@types/react": "npm:~19.1.10"
+    "@types/react-dom": "npm:~19.1.7"
+    "@types/react-native-web": "npm:^0"
+    expo: "npm:54.0.31"
+    expo-blur: "npm:~15.0.8"
+    expo-glass-effect: "npm:~0.1.8"
+    expo-image-picker: "npm:~17.0.10"
+    expo-linear-gradient: "npm:~15.0.8"
+    expo-location: "npm:~19.0.8"
+    expo-maps: "npm:^0.12.10"
+    expo-modules-autolinking: "npm:~3.0.22"
+    expo-status-bar: "npm:~3.0.9"
+    react: "npm:19.1.0"
+    react-dom: "npm:19.1.0"
+    react-native: "npm:0.81.5"
+    react-native-bottom-tabs: "npm:^1.0.2"
+    react-native-gesture-handler: "npm:~2.28.0"
+    react-native-safe-area-context: "npm:~5.6.0"
+    react-native-screens: "npm:~4.16.0"
+    react-native-svg: "npm:15.12.1"
+    react-native-webview: "npm:13.15.0"
+    typescript: "npm:~5.9.2"
+  languageName: unknown
+  linkType: soft
+
+"alfamob-ios@workspace:native/ios":
+  version: 0.0.0-use.local
+  resolution: "alfamob-ios@workspace:native/ios"
   dependencies:
     "@am/native-modules": "workspace:^"
     "@babel/core": "npm:^7.25.2"

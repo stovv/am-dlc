@@ -8,6 +8,7 @@
   "workspaces": [
     "./dlc/*",
     "./native-modules",
-    "./native/ios"
+    "./native/ios",
+    "./native/android"
   ]
 }
