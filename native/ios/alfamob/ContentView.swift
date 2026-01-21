@@ -78,11 +78,11 @@ struct ContentView: View {
                         
                         CategoriesSection(categories: [
                           Category(name: "Связь", percentage: "100%", icon: "antenna.radiowaves.left.and.right", color: .red, bundleUrl: "", sheet: categoriesUseSheet),
-                            Category(name: "Мини Апп", percentage: "20%", icon: "airplane", color: .red, bundleUrl: "http://127.0.0.1:80/ios/template.hbc", sheet: categoriesUseSheet),
+                          Category(name: "Мини Апп", percentage: "20%", icon: "airplane", color: .red, bundleUrl: "http://127.0.0.1:80/ios/template.hbc", sheet: categoriesUseSheet),
                           Category(name: "Тревел", percentage: "20%", icon: "airplane", color: .red, bundleUrl: "http://127.0.0.1:80/ios/travel.hbc", sheet: categoriesUseSheet),
-                            Category(name: "Страховки", percentage: "10%", icon: "shield.fill", color: .red, bundleUrl: "", sheet: categoriesUseSheet),
-                            Category(name: "Заправки", percentage: "7%", icon: "fuelpump.fill", color: .orange, bundleUrl: "http://127.0.0.1:80/ios/maps.hbc", sheet: categoriesUseSheet),
-                            Category(name: "Рестораны", percentage: "5%", icon: "fork.knife", color: .red, bundleUrl: "", sheet: categoriesUseSheet)
+                          Category(name: "Страховки", percentage: "10%", icon: "shield.fill", color: .red, bundleUrl: "", sheet: categoriesUseSheet),
+                          Category(name: "Заправки", percentage: "7%", icon: "fuelpump.fill", color: .orange, bundleUrl: "http://127.0.0.1:80/ios/maps.hbc", sheet: categoriesUseSheet),
+                          Category(name: "Рестораны", percentage: "5%", icon: "fork.knife", color: .red, bundleUrl: "", sheet: categoriesUseSheet)
                         ])
                             .padding(.vertical, 8)
 
