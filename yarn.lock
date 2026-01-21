@@ -2905,9 +2905,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"alfamob-android@workspace:native/android":
+"alfamob-android@workspace:native/android-experimental":
   version: 0.0.0-use.local
-  resolution: "alfamob-android@workspace:native/android"
+  resolution: "alfamob-android@workspace:native/android-experimental"
   dependencies:
     "@am/native-modules": "workspace:^"
     "@babel/core": "npm:^7.25.2"

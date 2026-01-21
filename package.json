@@ -9,6 +9,7 @@
     "./dlc/*",
     "./native-modules",
     "./native/ios",
-    "./native/android"
+    "./native/android-experimental",
+    "./native/ios-package"
   ]
 }

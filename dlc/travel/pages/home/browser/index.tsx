@@ -142,6 +142,7 @@ export default function Browser({
                 domStorageEnabled
                 startInLoadingState
                 scalesPageToFit
+                showsVerticalScrollIndicator={false}
                 source={{
                   uri: route?.params?.uri ?? 'about:url',
                 }}
@@ -176,5 +177,6 @@ const styles = StyleSheet.create({
   webView: {
     flex: 1,
     width: '100%',
+    paddingBottom: 100,
   },
 });

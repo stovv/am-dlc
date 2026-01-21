@@ -2,9 +2,6 @@
   "name": "alfamob-ios",
   "version": "1.0.0",
   "private": true,
-  "scripts": {
-    "sync-shared-deps": "node ../../scripts/sync-shared-deps.js; yarn"
-  },
   "engines": {
     "node": ">=18"
   },
